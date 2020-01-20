@@ -5,3 +5,7 @@ command line
 check everything OK
 
 `dotnet build`
+
+try first test
+
+`dotnet test`
